@@ -4,10 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Roboto:300,400,600,700"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap"
       rel="stylesheet"
     />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,16 +20,54 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <a href="index.html" class="logo">BW</a>
-      <nav>
-        <ul>
-          <li><a href="#">Start</a></li>
-          <li><a href="#">O mnie </a></li>
-          <li><a href="#">Oferta</a></li>
-          <li><a href="#">Kontakt</a></li>
-        </ul>
+    <header class="hero-section">
+      <nav class="navbar">
+        <div class="logo">
+          <a
+            href="#"
+            style="
+              font-weight: 800;
+              font-size: 1.5rem;
+              color: #ffffff;
+              text-decoration: none;
+            "
+            >BW</a
+          >
+        </div>
+        <div class="nav-links">
+          <a href="#start">Start</a>
+          <a href="#onas">O nas</a>
+          <a href="#uslugi">Usługi</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
       </nav>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1>Budujemy cyfrową przyszłość <span>linii po linii</span>.</h1>
+          <p>
+            Tworzymy szybkie, responsywne i bezpieczne aplikacje webowe
+            dostosowane do Twojego biznesu.
+          </p>
+          <a href="#kontakt" class="btn-primary">Rozpocznij projekt</a>
+        </div>
+
+        <div class="hero-image-spacer">
+          <div class="floating-card glass-card">
+            <div class="card-icon">⚡</div>
+            <div class="card-info">
+              <h3>100% Core Web Vitals</h3>
+              <p>Zoptymalizowana wydajność</p>
+            </div>
+          </div>
+
+          <div class="floating-card glass-card tech-card">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Tailwind</span>
+          </div>
+        </div>
+      </div>
     </header>
   </body>
 </html>

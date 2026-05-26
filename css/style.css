@@ -1,42 +1,174 @@
 *{
-    margin:0px;
-    padding: 0px;
-    box-sizing: border-box;
-    font-family:'Roboto',sans-serif
+margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Plus Jakarta Sans', sans-serif;
 }
-header .logo {
-    font-family: 'Poppins',sans-serif;
-    margin:20px 20px;
-    position: absolute;
-    z-index: 1001;
-    
+/* Tło sekcji Hero */
+.hero-section {
+  position: relative;
+  background-image: url('../img/max.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
-nav{
-    position: sticky;
-    top:0;
-    z-index: 1000;
-    background-color: white;
-    padding: 16px ;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-shadow:0 2px 10px rgba(0,0,0,0.1);
-    background-color: aqua;
-   
-}
-nav ul{
-    display: flex;
-    justify-content: space-between;    
-    margin-left: auto;
-    margin-right: 140px;
-}
-nav ul li {
-    list-style: none;
-    margin-left:50px;
-    font-weight: bold;
- }
 
- a{
-    text-decoration: none;
+/* Przezroczyste menu na górze */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+  background: transparent;
+}
 
+.nav-links a {
+  color: #1E293B;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 2rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #0284C7; /* Kolor akcentu */
+}
+
+/* Główny kontener treści */
+.hero-container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Podział na pół */
+  align-items: center;
+  padding: 0 4rem;
+}
+
+.hero-content {
+  max-width: 540px;
+}
+
+/* Stylizacja H1 */
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0F172A;
+  margin-bottom: 1.5rem;
+}
+
+/* Highlight jednego słowa w H1 */
+.hero-content h1 span {
+  color: #0284C7; 
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  color: #475569;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+/* Nowoczesny przycisk z delikatnym shadow matchingiem */
+.btn-primary {
+  display: inline-block;
+  background-color: #0284C7;
+  color: #ffffff;
+  padding: 0.875rem 2rem;
+  border-radius: 0.375rem; /* Delikatne zaokrąglenie pasujące do ostrych linii */
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 6px -1px rgba(2, 132, 199, 0.2), 0 2px 4px -1px rgba(2, 132, 199, 0.1);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #0369A1;
+  transform: translateY(-2px);
+}
+/* Styl dla kontenera kart po prawej */
+.hero-image-spacer {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end; /* Wyrównanie do prawej krawędzi */
+  padding-right: 10%;
+}
+
+/* Efekt Szkła (Glassmorphism) */
+.glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04);
+  border-radius: 16px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Pozycjonowanie i animacja unoszenia (Floating effect) */
+.floating-card {
+  position: absolute;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pierwsza karta - wyżej */
+.floating-card:nth-child(1) {
+  top: 30%;
+  right: 15%;
+}
+
+/* Druga karta - niżej, z przesuniętą animacją, żeby nie ruszały się identycznie */
+.floating-card:nth-child(2) {
+  top: 55%;
+  right: 25%;
+  animation-delay: -3s; 
+}
+
+/* Detale wnętrza kart */
+.card-icon {
+  font-size: 1.75rem;
+  background: rgba(2, 132, 199, 0.1);
+  padding: 0.5rem;
+  border-radius: 12px;
+}
+
+.card-info h3 {
+  font-size: 1rem;
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.card-info p {
+  font-size: 0.85rem;
+  color: #475569;
+  margin: 0;
+}
+
+.tech-tag {
+  background: rgba(15, 23, 42, 0.05);
+  color: #0F172A;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Płynna animacja lewitowania */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
 }
