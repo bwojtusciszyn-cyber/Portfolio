@@ -3,6 +3,7 @@ margin: 0;
       padding: 0;
       box-sizing: border-box;
       font-family: 'Plus Jakarta Sans', sans-serif;
+      scroll-behavior: smooth;
 }
 /* Tło sekcji Hero */
 .hero-section {
@@ -23,11 +24,20 @@ margin: 0;
 /* Przezroczyste menu na górze */
 .navbar {
   display: flex;
- 
   justify-content: space-between;
   align-items: center;
-  padding: 2rem 4rem;
+  padding: .5rem 4rem;
   background: transparent;
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1001;
+  background: rgba(255, 255, 255, 0.55);  
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4); */
 }
 nav-links{
   display:flex;
@@ -35,7 +45,7 @@ nav-links{
 }
 
 .nav-links a {
-  color: #ffffff;
+  color: #555555;
   text-decoration: none;
   font-weight: 500;
   margin-left: 2rem;
@@ -63,14 +73,14 @@ nav-links{
 
 
 .nav-links a:hover {
-  color: #0284C7; /* Kolor akcentu */
+  color: #0284C7; 
 }
 
-/* Główny kontener treści */
+
 .hero-container {
   flex: 1;
   display: grid;
-  grid-template-columns: 1fr 1fr; /* Podział na pół */
+  grid-template-columns: 1fr 1fr; 
   align-items: center;
   padding: 0 4rem;
 }
@@ -79,7 +89,7 @@ nav-links{
   max-width: 540px;
 }
 
-/* Stylizacja H1 */
+
 .hero-content h1 {
   font-size: 3.5rem;
   font-weight: 800;
@@ -88,7 +98,7 @@ nav-links{
   margin-bottom: 1.5rem;
 }
 
-/* Highlight jednego słowa w H1 */
+
 .hero-content h1 span {
   color: #0284C7; 
 }
@@ -100,13 +110,13 @@ nav-links{
   line-height: 1.6;
 }
 
-/* Nowoczesny przycisk z delikatnym shadow matchingiem */
+
 .btn-primary {
   display: inline-block;
   background-color: #0284C7;
   color: #ffffff;
   padding: 0.875rem 2rem;
-  border-radius: 0.375rem; /* Delikatne zaokrąglenie pasujące do ostrych linii */
+  border-radius: 0.375rem; 
   font-weight: 600;
   text-decoration: none;
   box-shadow: 0 4px 6px -1px rgba(2, 132, 199, 0.2), 0 2px 4px -1px rgba(2, 132, 199, 0.1);
@@ -117,18 +127,18 @@ nav-links{
   background-color: #0369A1;
   transform: translateY(-2px);
 }
-/* Styl dla kontenera kart po prawej */
+
 .hero-image-spacer {
   position: relative;
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-end; /* Wyrównanie do prawej krawędzi */
+  align-items: flex-end; 
   padding-right: 10%;
 }
 
-/* Efekt Szkła (Glassmorphism) */
+
 .glass-card {
   background: rgba(255, 255, 255, 0.45);
   backdrop-filter: blur(12px) saturate(120%);
@@ -143,26 +153,26 @@ nav-links{
   
 }
 
-/* Pozycjonowanie i animacja unoszenia (Floating effect) */
+
 .floating-card {
   position: absolute;
   animation: float 6s ease-in-out infinite;
 }
 
-/* Pierwsza karta - wyżej */
+
 .floating-card:nth-child(1) {
   top: 30%;
   right: 15%;
 }
 
-/* Druga karta - niżej, z przesuniętą animacją, żeby nie ruszały się identycznie */
+
 .floating-card:nth-child(2) {
   top: 55%;
   right: 25%;
   animation-delay: -3s; 
 }
 
-/* Detale wnętrza kart */
+
 .card-icon {
   font-size: 1.75rem;
   background: rgba(2, 132, 199, 0.1);
@@ -189,6 +199,25 @@ nav-links{
   border-radius: 20px;
   font-size: 0.85rem;
   font-weight: 600;
+}
+.about-section{
+  background-image: url('../img/max.png');
+  transform: rotate(180deg);
+  background-size:cover;
+  background-position: center;
+  height: 100vh;
+}
+.services-section{
+  background-image: url('../img/back_one.png');
+  background-size:cover;
+  background-position: center;
+  height: 100vh;
+}
+.projects-section{
+  background-image: url('../img/back_two.png');
+  background-size:cover;
+  background-position: center;
+  height: 100vh;
 }
 
 /* Płynna animacja lewitowania */
