@@ -14,23 +14,53 @@ margin: 0;
   display: flex;
   flex-direction: column;
 }
-
+.logo a{
+  font-weight: 800;
+  font-size:1.5rem;
+  color:white;
+  text-decoration: none;
+}
 /* Przezroczyste menu na górze */
 .navbar {
   display: flex;
+ 
   justify-content: space-between;
   align-items: center;
   padding: 2rem 4rem;
   background: transparent;
 }
+nav-links{
+  display:flex;
+  gap:25px;
+}
 
 .nav-links a {
-  color: #1E293B;
+  color: #ffffff;
   text-decoration: none;
   font-weight: 500;
   margin-left: 2rem;
   transition: color 0.2s;
+  position: relative;
+  padding-bottom: 6px;
 }
+
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  top:100%;
+  left:0;
+  width:0;
+  border-radius: 5px;
+
+  height:5px;
+  background-color:#0284C7;
+  transition:width 0.3s ease-in-out;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
 
 .nav-links a:hover {
   color: #0284C7; /* Kolor akcentu */
@@ -110,6 +140,7 @@ margin: 0;
   display: flex;
   align-items: center;
   gap: 1rem;
+  
 }
 
 /* Pozycjonowanie i animacja unoszenia (Floating effect) */
